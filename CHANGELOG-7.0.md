@@ -1,8 +1,5 @@
 # Changelog - Version 7.0
 
-> **Status: in development.** This document tracks changes landing on the `7.0` branch.
-> Nothing here is released yet, and the contents may still change.
-
 ## Breaking Changes
 
 - A field definition given as a string is now always treated as an XPath. Before, a string
@@ -52,9 +49,6 @@ $dataset = new XmlStreamDataset(
 
 - `byjg/anydataset` is now `^7.0`.
 - `byjg/serializer` `^7.0` is now required directly (it came only through `byjg/anydataset`).
-
-While 7.0 is unreleased these resolve to `7.0.x-dev` from each component's
-`7.0` branch, via `minimum-stability: dev` with `prefer-stable: true`.
 
 ## Toolchain
 
